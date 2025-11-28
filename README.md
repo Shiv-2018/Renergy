@@ -128,6 +128,6 @@ Contributions are welcome! Please fork the repository and submit a pull request.
 
 ## ✨ Authors
 
-- **Ratnesh Kumar Jaiswal**
-- Contact: ratnesh.kr.jais@gmail.com | [LinkedIn](https://www.linkedin.com/in/ratnesh-kumar-jaiswal/)
+- **Shivendra Singh**
+- Contact: shivindra2018@gmail.com 
 
